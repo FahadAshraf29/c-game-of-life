@@ -1,0 +1,13 @@
+# build outputs
+bin/
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# editor/ide
+.vscode/
+.idea/
+*.swp
+.DS_Store
